@@ -201,9 +201,48 @@
 
 #---------------------------------------------------------
 
-sentence = "the cat and the hat"
-words = sentence.split()
-counts = {}
-for word in words:
-    counts[word] = counts.get(word, 0) + 1
-print(counts)
+# sentence = "the cat and the hat"
+# words = sentence.split()
+# counts = {}
+# for word in words:
+#     counts[word] = counts.get(word, 0) + 1
+# print(counts)
+
+#---------------------------------------------------------
+
+#Comprehensions
+
+# # Loop version
+# squares = []
+# for n in [1, 2, 3, 4]:
+#     squares.append(n * n)
+
+# # Comprehension: same result
+# squares = [n * n for n in [1, 2, 3, 4]]     # [1, 4, 9, 16]
+
+# # With a filter
+# evens = [n for n in nums if n % 2 == 0]
+
+# # Dict version:
+# lengths = {w: len(w) for w in ["hi", "cat"]}   # {'hi': 2, 'cat': 3}
+
+#---------------------------------------------------------
+
+# # nums = [1, 2, 3, 4, 5, 6]
+# # evens = [n for n in nums if n % 2 == 0]
+# # print(evens)
+
+# evens = [n for n in [1, 2, 3, 4, 5, 6] if n % 2 == 0]
+# print(evens)
+
+# # nums = {1, 2, 3, 4, 5}
+# # squares = [n * n for n in nums]
+# # print(squares)
+
+# squares = {n: n * n for n in [1, 2, 3, 4, 5]}
+# print(squares)
+
+# upper_words = [w.upper() for w in ["hi", "cat"]]
+# print(upper_words)
+
+#---------------------------------------------------------
