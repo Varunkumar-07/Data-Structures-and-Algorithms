@@ -21,18 +21,34 @@
 # Follow-up: Can you come up with an algorithm that is less than O(n2) time complexity?
 
 
-class Solution:
-    def twoSum(self, nums: list[int], target: int) -> list[int]:
+# class Solution:
+#     def twoSum(self, nums: list[int], target: int) -> list[int]:
         
-        seen = {} 
+#         seen = {} 
         
-        for i, num in enumerate(nums):
-            complement = target - num
+#         for i, num in enumerate(nums):
+#             complement = target - num
             
-            if complement in seen:
-                return [seen[complement], i]
+#             if complement in seen:
+#                 return [seen[complement], i]
             
-            seen[num] = i
+#             seen[num] = i
 
-s = Solution()
-print(s.twoSum([2, 7, 11, 15], 9))
+# s = Solution()
+# print(s.twoSum([2, 7, 11, 15], 9))
+
+
+
+nums = [2, 7, 11, 15]
+target = 9
+
+seen = {}  
+
+for i in range(len(nums)):
+    needed = target - nums[i]
+
+    if needed in seen:
+        print([seen[needed], i])
+        break
+
+    seen[nums[i]] = i
